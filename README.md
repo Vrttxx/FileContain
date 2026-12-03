@@ -20,4 +20,6 @@ FileContain is an open-source desktop application for organizing projects and di
 
 MIT License — Copyright (c) 2026 Vrttxx
 
+## Note
+
 - Developed by with the assistance of artificial intelligence tools.

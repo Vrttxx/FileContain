@@ -1,5 +1,5 @@
 # FileContain
-FileContain is an open-source desktop application for organizing projects and digital resources.
+FileContain is an open-source desktop application that lets you create projects, import files, and keep everything organized in one place. It provides a simple and structured workspace to manage your projects and their associated files.
 
 **Developed by Vrttxx**
 

@@ -35,7 +35,6 @@ Or... you could just use FileContain.
 - **Automatic storage management.** Your projects stay organized while FileContain keeps track of their storage usage.
 - **Quick Look and previews.** Take a look at your files without opening everything separately.
 - **Notes and details.** Keep useful information right next to your files.
-- **Bulk actions.** Manage multiple files without losing your afternoon.
 - **ZIP export and import.** Pack an entire project, send it to a friend, and let them restore it with one click.
 - **Trash and Undo.** Because everyone makes mistakes. Even professionals.
 

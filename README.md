@@ -5,7 +5,7 @@ FileContain is an open-source desktop application that lets you create projects,
 
 ## Screenshots
 
-![FileContain Main Interface](assets/photos/interface.png)
+![FileContain Main Interface](assets/photos/interface2.png)
 
 ## Features
 

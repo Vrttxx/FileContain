@@ -3,6 +3,10 @@ FileContain is an open-source desktop application that lets you create projects,
 
 **Developed by Vrttxx**
 
+## Download
+
+Get the latest Windows x64 installer from the [Releases page](https://github.com/Vrttxx/FileContain/releases/latest).
+
 ## Screenshots
 
 ![FileContain Main Interface](assets/photos/interface2.png)
@@ -11,15 +15,21 @@ FileContain is an open-source desktop application that lets you create projects,
 
 - Project and file organization
 - Categories, tags and favorites
-- File previews
-- Search functionality
-- Import and export
-- Modern interface
-- And Much More...
+- Image, PDF and text previews
+- Notes on every file
+- Search, sorting and filters
+- ZIP import and export, with optional password protection
+- Trash and Undo
+- Dark and light themes
+- Modern PySide6 interface
+- And much more...
 
-## License
+## Run from source
 
-MIT License — Copyright (c) 2026 Vrttxx
+```
+py -m pip install pyside6 pillow cryptography
+py filecontain_qt.py
+```
 
 # Why FileContain Instead of Just File Explorer?
 
@@ -33,9 +43,9 @@ Or... you could just use FileContain.
 - **Projects, not just folders.** Give your work its own organized space.
 - **Tags and favorites.** Find what you need without playing hide-and-seek with your files.
 - **Automatic storage management.** Your projects stay organized while FileContain keeps track of their storage usage.
-- **Quick Look and previews.** Take a look at your files without opening everything separately.
-- **Notes and details.** Keep useful information right next to your files.
-- **ZIP export and import.** Pack an entire project, send it to a friend, and let them restore it with one click.
+- **Quick previews.** Take a look at your files without opening everything separately.
+- **Notes.** Keep useful information right next to your files.
+- **ZIP export and import.** Pack an entire project, send it to a friend, and let them import it in a few clicks.
 - **Trash and Undo.** Because everyone makes mistakes. Even professionals.
 
 ### The best part?
@@ -52,4 +62,10 @@ We're not judging.
 
 ## Note
 
-- Developed by with the assistance of artificial intelligence tools.
+- Developed with the assistance of artificial intelligence tools.
+
+## License
+
+MIT License — Copyright (c) 2026 Vrttxx
+
+FileContain uses [PySide6](https://pypi.org/project/PySide6/), which is available under the LGPL license.
